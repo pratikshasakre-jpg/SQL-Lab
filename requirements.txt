@@ -1,0 +1,6 @@
+sqlalchemy==2.0.15
+setuptools==65.0.0
+numpy>=1.25
+pandas
+streamlit
+altair==4.2.2
