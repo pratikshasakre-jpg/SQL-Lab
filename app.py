@@ -715,5 +715,5 @@ if st.button("Show Tables"):
     finally:
         conn.close()
 
-st.caption("Created by :red[Fejan] ✨")
+st.caption("Created by :red[Pratiksha] ✨")
 
